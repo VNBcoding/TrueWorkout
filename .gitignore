@@ -5,3 +5,5 @@ runs/
 *.mp4
 *.mov
 .DS_Store
+angles.npy
+proof_*.png
